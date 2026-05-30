@@ -176,32 +176,15 @@ formatTanggal(val) {
   const bulan = ['Januari','Februari','Maret', ...]
   return `${d.getDate()} ${bulan[d.getMonth()]} ${d.getFullYear()}`
 }
+
 ```
-
----
-
-## 📊 Rubrik Penilaian
-
-| Kriteria | Poin |
-|---|---|
-| Arsitektur & Struktur Proyek Vue.js (Component & Template) | 20 |
-| Data Binding & Directive, Array, dan Filter | 10 |
-| Conditional (v-if, v-else-if, v-else, v-show) | 7 |
-| Computed Property & Methods | 10 |
-| Watchers (min. 2, implementasi 8) | 10 |
-| Form Input, Validasi, Event Handler Mouse & Keyboard | 20 |
-| Kreativitas UI/UX | 8 |
-| Penjelasan Video | 15 |
-| **Total** | **100** |
-
----
 
 ## 👤 Identitas
 
 | | |
 |---|---|
-| **Nama** | [NAMA LENGKAP] |
-| **NIM** | [NIM KAMU] |
+| **Nama** | Farid Wajdi |
+| **NIM** | 051428695 |
 | **Mata Kuliah** | STSI4209 – Framework JavaScript |
 | **Universitas** | Universitas Terbuka |
 
